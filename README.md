@@ -29,9 +29,15 @@ So far, I have satisfied the fourth course outcome when it comes to the enhancem
 
 Regarding the process of the artifact’s modification and enhancement, I have learned many things throughout. First, I was able to better hone my skills with OpenGL’s tools that I have learned back at CS 330 – Computational Graphics and Visualization. I took the skills I have learned with Object-Oriented Programming to turn an originally flat file into something more robust and relatively better performing as a result. However, I do feel as though there are some issues that I am still currently facing with this very assignment.
 
-When it comes to the circles interacting, they interact relatively fine with the paddle and the NORMAL brick classes, however the DURABLE and REFLECTIVE types have been proving to be a bit more cumbersome. In the case of the former, I found out the current enhancement treats the DURABLE bricks as instantly damageable along with the NORMAL type, while the REFLECTIVE bricks did not offer any meaningful interactions.
+I initially implemented the interactions between the circle and the different brick classes through if-else statements, which worked with the paddle and the normal brick classes, although the durable and reflective bricks were troublesome in which they either broke immediately (durable) or did not interact (reflective). Of course, I decided to make the necessary changes by refactoring elements in the model.cpp file by establishing an if-else statement comprising of a formula which was designed to prevent the circle from clipping and breaking any bricks in a single hit.
 
-However, I was able to make the necessary changes to this very issue by refactoring many parts of the model.cpp file by implementing a formula which prevents the circle from colliding with the bricks causing instant damage regardless of type, along with implementing a switch-case statement which highlights the specific brick classes, and adding a method where the direction of the circle changes downward upon colliding with the reflecting bricks without doing major damage. In model.h of course, I added an extra if statement where the reflective brick's stamina is set to 2.
+```circle.y = brick.y - (brick.width / 2.0f) - circle.radius - 0.001f;``` (when circle.vy is greater than 0)
+
+I decided to use switch-case statements with the goal of meaningfully segmenting the different circle and brick class interactions, which worked in my favor as the reflective bricks now reflected the circle upon collision, and the durable bricks have more health.
+
+In model.h, I added an extra if statement where the reflective brick's stamina is set to 2.
+
+```if (bt == REFLECTIVE) { stamina = 2; }```
 
 The original version of the CS 330 8-2 Assignment:
 [Original-Code](https://github.com/LeonM2004/ePortfolio/tree/artifact-1/Original-Code)
