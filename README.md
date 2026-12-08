@@ -20,12 +20,12 @@ I chose the CS-330 Module 8-2 Assignment as the artifact to enhance and implemen
 In turn, I improved the artifact with means to showcase how my skills have improved when it comes to Object-Oriented Programming through methods similar to that of MVC routing (with models, views, and the main file serving as the controller), along with testing my skills with OpenGL tools. I was able to make the following meaningful changes: I turned the paddle into its own separate class, along with a method where only one ball was returned, along with using a for loop to create rows of bricks of various types while retaining their unique properties. I separated the functionality of the objects into a modelling file (model.h and model.cpp) while I reserved the rendering for the view file (view.h and view.cpp), while ultimately keeping the original maincode whilst enhancing it to also double as the application’s controller.
 
 
-** 3.	Did you meet the course outcomes you planned to meet with this enhancement in Module One? Do you have any updates to your outcome-coverage plans? **
+**3.	Did you meet the course outcomes you planned to meet with this enhancement in Module One? Do you have any updates to your outcome-coverage plans? **
 
 So far, I have satisfied the fourth course outcome when it comes to the enhancements made with the first artifact. Ultimately, I had to slightly deviate from the original pseudocode in Module One, with which I moved the method for the collision physics into the main file while instead using the view method as a means to render the bricks, the paddle, and the circle, to which includes how they physically appear in-game. However, I do feel as though despite some hiccups, the changes made were more than enough to meaningfully enhance the application.
 
 
-** 4.	Reflect on the process of enhancing and modifying the artifact. What did you learn as you were creating it and improving it? What challenges did you face?**
+**4.	Reflect on the process of enhancing and modifying the artifact. What did you learn as you were creating it and improving it? What challenges did you face?**
 
 Regarding the process of the artifact’s modification and enhancement, I have learned many things throughout. First, I was able to better hone my skills with OpenGL’s tools that I have learned back at CS 330 – Computational Graphics and Visualization. I took the skills I have learned with Object-Oriented Programming to turn an originally flat file into something more robust and relatively better performing as a result. However, I do feel as though there are some issues that I am still currently facing with this very assignment.
 
