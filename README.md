@@ -112,7 +112,7 @@ When it came to working on this enhancement, I was able to satisfy both the thir
 **4.	Reflect on the process of enhancing and modifying the artifact. What did you learn as you were creating it and improving it? What challenges did you face?**
  
 When it came to the process of enhancing and modifying the artifact, I figured that for a project that is meant for the average userbase, the security measures that were put in place were nowhere near optimally secure. I decided to retrace my steps from CS 305 where I learned about security measures such as SHA-256, along with Full-Stack Development Class, along with remembering the importance of hashing and salting sensitive information for this given assignment, so I took the opportunity to improve upon the application’s security so now when the database is displayed, only the username remains unchanged while the password values are broken up into hashed and salted values.
-I unfortunately was unable to get the other half of my pseudocode implemented into the code, initially I proposed the idea of adding either the user ID or the username itself into the weight table database, although I came to realize the potential of multiple proponents of the code itself having to be reworked in order to accommodate these very changes, so I had to abandon those plans.
+I unfortunately was unable to get the other half of my pseudocode implemented into the code, initially I proposed the idea of adding either the user ID or the username itself into the weight table database, although I came to realize the potential of multiple proponents of the code itself having to be reworked in order to accommodate these very changes, so I had to abandon those plans. I wound up making a few small changes to the app's UI beforehand (choosing a more appealing palette)
 
 ### Links to the Original and Enhancement Code for Artifacts 2 and 3
 
@@ -122,6 +122,14 @@ The original version of the CS 360 Module 7-3 Weight Tracking App Project:
 The enhancements made for CS 499's Second and Third Enhancements
 [Enhancements](https://github.com/LeonM2004/ePortfolio/tree/artifacts-2%2B3/Enhancement)
 
+Following files to check to review the Enhancements made to each artifact:
+- Enhancement Two: ```DatabaseHelperWgt.java``` (Added QuickSort method via calling upon the newly added file, and Individual ID search), ```ActivityTracker.java``` (Changed EditActivity to display Delete when Data is being changed, Reworked the cursor to use the array adapter from ```WeightDataAdapter.java```), File Added: ```WeightDataSorter.java```
+- Enhancement Three: ```DatabaseHelperWgt.java``` (Improved the CRUD of the original program so that it can properly be updated and deleted), ```DataBaseHelper.java``` (Improved the password method to now hash/salt the information within the database)
+ 
+To run the two programs via Android Studio, it is important to have the following:
+- Android 16.0 ("Baklava") with API level of 36.0 installed (for emulation purposes)
+- Wait for Gradle to sync the projects once implemented
+- Clean the projects and then Build Projects before Running
 
 ### Education
 - Southern New Hampshire University
